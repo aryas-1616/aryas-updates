@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "releaseName": "updater.html",
+  "releaseNotes": "• Added new software optimization tweaks\n• Improved hardware locking security\n• Bug fixes and performance improvements",
+  "downloadUrl": "",
+  "mandatory": false,
+  "publishedAt": "2026-07-29T19:30:00.885Z"
+}
