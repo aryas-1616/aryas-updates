@@ -1,8 +1,8 @@
 {
   "version": "1.0.1",
-  "releaseName": "aryas",
+  "releaseName": "update.json",
   "releaseNotes": "• Added new software optimization tweaks\n• Improved hardware locking security\n• Bug fixes and performance improvements",
   "downloadUrl": "https://discord.com/channels/1382354154894262313/1483167676628205628/1532109652173783123",
-  "mandatory": true,
-  "publishedAt": "2026-07-29T19:45:21.374Z"
+  "mandatory": false,
+  "publishedAt": "2026-07-29T19:37:02.824Z"
 }
